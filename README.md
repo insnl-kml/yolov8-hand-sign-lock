@@ -15,4 +15,4 @@ Sistem autentikasi kata sandi berbasis gestur tangan (angka 0–9) secara *real-
 
 ## How to Run
 1. Install dependensi: `pip install -r requirements.txt`
-2. Jalankan skrip deteksi & kontrol servo: `python main.py` *(sesuaikan nama file)*
+2. Jalankan skrip deteksi & kontrol servo: `python main.py`
